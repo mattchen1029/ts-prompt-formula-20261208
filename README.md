@@ -20,5 +20,9 @@ The program writes a single prompt that:
 ## Run
 
 ```sh
-python3 main.py        # writes /output/entry.txt (958 characters)
+python3 main.py                         # writes /output/entry.txt (958 characters)
+python3 main.py --output out.txt        # write to a custom path
+python3 main.py --print                 # print the formula instead of writing a file
 ```
+
+Before writing or printing, the program self-checks that the formula still contains all four placeholders (`[APP]`, `[STACK]`, `[USER]`, `[FEATURES]`) and all four gate commands (`npm run typecheck`, `npm run lint`, `npm test`, `npm run build`), and exits with an error if any is missing.
